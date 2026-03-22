@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Question 6 - Highlight Tutorials</title>
+</head>
+<body>
+
+    <div class="tutorial">
+        <p>PHP</p>
+    </div>"
+
+    <div>
+        <p>Java</p>
+    </div>
+
+    <div class="tutorial">
+        <p>Python</p>
+    </div>
+
+    <button id="btn1"> Click to see effect</button>
+
+    <script>
+        //Select all elements with the class "tutorial"
+        const tutorialDivs = document.querySelectorAll(".tutorial");
+
+        //Click event
+        document.getElementById("btn1").addEventListener("click", function() {
+
+            //Loop through each tutorial div and change background color
+            tutorialDivs.forEach(function(div) {
+                div.style.backgroundColor = "yellow";
+            });
+        });
+    </script>
+</body>
+</html>

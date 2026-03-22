@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Question 5 - Change Colors on Click</title>
+</head>
+<body>
+<p>PHP</p>
+<p>Java</p>
+<p id="targetparagraph">Python</p>
+
+<script>
+    //Paragraph with the ID "targetparagraph"
+    const target = document.getElementById("targetparagraph");
+
+    //Click event listener to that paragraph
+    target.addEventListener("click", function() {
+
+        //text color and background color when clicked
+        target.style.color = "white";
+        target.style.backgroundColor = "blue";
+    });
+</script>
+</body>
+</html>

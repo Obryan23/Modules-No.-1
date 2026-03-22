@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Question 12 - Hide Paragraphs</title>
+</head>
+<body>
+
+    <p id="demo">Click the button, and this paragraph will be removed from the DOM.</p>
+
+    <button onclick="myFunction()">Remove paragraph</button>
+
+    <script>
+        function myFunction() {
+            const para = document.getElementById("demo");
+            para.remove();
+        }
+    </script>
+</body>
+</html>

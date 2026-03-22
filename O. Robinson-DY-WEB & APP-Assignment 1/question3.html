@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Queion 3 - Add Red Border</title>
+        <head>
+            <body>
+                <textarea>HTML & CSS gives us structure and style</textarea>
+                <textarea>JavaScript brings our webpage to life!!</textarea>
+
+                <p>jQuery</p>
+                <p>JavaScript</p>
+
+                <button id="button1">Click to check the effect</button>
+
+                <script>
+                    //Find all <textarea> and <p> elements in the document.
+                    const textareas = document.querySelectorAll("textarea");
+                    const paragraphs = document.querySelectorAll("p");      
+
+                    //Add a click event
+                    document.getElementById("button1").addEventListener("click", function() {
+
+                    //Loop through all textareas and set borders t red
+                    textareas.forEach(function(item) {
+                        item.style.border = "2px solid red";
+                    })
+                    //Loop through all paragraphs and set borders t red
+                    paragraphs.forEach(function(item) {
+                        item.style.border = "2px solid red"
+                    });
+
+                    });
+
+                </script>
+
+            </body>
+        </head>
+</html>

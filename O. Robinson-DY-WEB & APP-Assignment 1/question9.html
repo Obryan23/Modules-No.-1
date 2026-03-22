@@ -1,0 +1,34 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Question 9 - Display Style Tag Content</title>
+
+    <style>
+
+        p {
+            color: rgb(255, 166, 0);
+            font-size: 50px;
+        }
+        </style>
+</head>
+<body>
+        <p>Click the button to display the style properties of this document.</p>
+        <button onclick="myFunction()">Try it</button>
+
+    <p id="demo"></p>
+    <script>
+        function myFunction() {
+        //Select the <style> tag
+        const styleTag = document.querySelector("style");
+
+        //Get CSS text inside the <style>
+        const cssContent = styleTag.textContent;
+
+        //Display the CSS text inside p
+        document.getElementById("demo").textContent = cssContent;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Question 11 - Mouse Enter and Leave Effects</title>
+</head>
+<body>
+
+    <p>Move the mouse over this and next paragraph.</p>
+    <p>Web development tutorials</p>
+
+    <script>
+        //Select all <p> elements
+        const paragraphs = document.querySelectorAll("p");
+
+        //Loop through each paragraph
+        paragraphs.forEach(function(p) {
+
+        //Mouse enters: make text bold and blue
+        p.addEventListener("mouseenter", function() {
+            p.style.fontWeight = "bold";
+            p.style.color = "blue";
+        });
+
+        //Mouse leaves
+        p.addEventListener("mouseleave", function() {
+            p.style.fontWeight = "normal";
+            p.style.color = "black";        
+        });
+
+        })
+    </script>
+</body>
+</html>

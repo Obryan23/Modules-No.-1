@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Question 7 - Dropdown Message</title>
+</head>
+<body>
+    <h3>select a programming language:</h3>
+    <select id="dropdown">
+    <option value="">-- Select a language --</option>
+    <option value="php">PHP</option>
+    <option value="java">Java</option>
+    <option value="python">Python</option>
+    <option value="javascript">JavaScript</option>
+
+    </select>
+    <p id="message"></p>
+    <script>
+        //Select the dropdown element
+        const dropdown = document.getElementById("dropdown");
+
+        //Add an event listener
+        dropdown.addEventListener("change", function(){
+
+            //Get the selected value
+            let choice = dropdown.value;
+
+            //Display a message
+            let msg = "";
+
+            switch (choice) {
+                case "php":
+                msg = "You selected PHP";
+                break;
+
+                case "java":
+                msg = "You selected Java";
+                break;
+
+                case "python":
+                msg = "You selected Python";
+                break;
+
+                case "javascript":
+                msg = "You selected JavaScript";
+                break;
+                default:
+                msg = "Please select a language from the dropdown.";
+
+            }
+            //Display mssg in <p> element
+                document.getElementById("message").textContent = msg;
+        })
+    </script>
+</body>
+</html>
